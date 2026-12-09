@@ -1,1 +1,49 @@
+name: sds320
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - setuptools<81
 
+  # Notebook environment
+  - jupyterlab
+  - notebook
+  - ipykernel
+
+  # GeoAI and ML stack
+  - geoai
+  - samgeo
+  - pytorch
+  - torchgeo
+  - torchvision
+  - segment-geospatial
+
+  # Geospatial stack
+  - gdal
+  - proj
+  - pyproj
+  - rasterio
+  - rioxarray
+  - xarray
+  - geopandas
+  - shapely
+  - fiona
+  - pyogrio
+  - folium
+  - leafmap
+  - localtileserver
+
+  # General scientific Python
+  - numpy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - scikit-image
+  - tqdm
+  - requests
+
+  # Cloud/data access
+  - boto3
+  - s3fs
+  - awscli
