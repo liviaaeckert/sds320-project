@@ -19,10 +19,17 @@ List the datasets, providers, access routes, dates, formats and licences where r
 
 Briefly explain the main workflow and method choices.
 
+For this project GeoAI semantic segmentation was used. 
+
 ---
 ## Repository structure
 
 Explain the main folders and important files.
+
+The data folder contains both raw data and processed data, categorized according to vector and raster data.
+The notebooks show the different sections of the project. They are ennumerated and labeled. 
+
+ADD RESULTS FOLDER
 
 ---
 ## How to run
