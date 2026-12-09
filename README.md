@@ -2,12 +2,12 @@
 ---
 ## Short summary
 
-This is the GitHub repository for my project Surface Types in the Area of Solothurn. A project conducted in the frame of the course SDS320 at the University of Zurich in the autumn semester 2026
+This is the GitHub repository for my project Surface Types in the Area of Solothurn. A project conducted in the frame of the course SDS320 at the University of Zurich in the autumn semester 2026.
 
 ---
 ## Research question
 
-State the final research question.
+In the area of Solothurn, to what extent can Geo AI, especially semantic segmentation, be used and trained to distinguish between natural and hard road surfaces ?
 
 ---
 ## Data sources
