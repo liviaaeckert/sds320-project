@@ -1,6 +1,6 @@
-The following two raw datasets were used in this project: 
+# Datasets used in this project
 
-
+---
 Dataset name: SWISSTLM3D, Version 2.4
 Provider: Federal Office of Topography swisstopo
 URL or access route: https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d
@@ -13,6 +13,7 @@ Licence: According to the Nutzungsbedingungen für kostenlose Geodaten und Geodi
 Processing notes: Publicly available datasets
 Can the data be shared publicly?
 
+---
 
 Dataset name: SWISSIMAGE RS
 Provider: Federal Office of Topography swisstopo provided by ETH library 
@@ -24,3 +25,5 @@ Format: Raster data
 Coordinate reference system: 
 Licence: 
 Processing notes: Not publicly accessible
+
+---
