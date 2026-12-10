@@ -1,4 +1,4 @@
-# sds320-project: Road Surface Types in the Area of Solothurn
+# Road Surface Types in the Area of Solothurn
 ---
 ## Short summary
 
@@ -68,6 +68,11 @@ This project is limited in that it only looks at a small AOI. Future projects mi
 
 
 An further option is the use of hand-labelling polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Further investiation might be needed. 
+
+---
+## Further references consulted in this project
+- https://hendrikwulf.github.io/sds320-jb/
+- https://tech.stdl.ch/PROJ-ROADSURF/#23-swissimage-rs
 
 ---
 ## AI use
