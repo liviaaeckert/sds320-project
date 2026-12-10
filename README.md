@@ -1,4 +1,4 @@
-# sds320-project: Road Surface Types in the Area of Solothurn
+Road Surface Types in the Area of Solothurn
 ---
 ## Short summary
 
