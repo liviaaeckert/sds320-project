@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Additional things 
+data/
+data/processed
+data/raw
+results/
+*.tif
+*.gpkg
+.ipynb_checkpoints/
+__pycache__/
