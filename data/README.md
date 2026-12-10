@@ -1,5 +1,7 @@
-# Datasets used in this project
+# Datasets explained 
 
+## Raw Datasets
+The following raw datasets were used in this project: 
 ---
 
 Dataset name: SWISSTLM3D, Version 2.4
@@ -27,4 +29,8 @@ Coordinate reference system:
 Licence: 
 Processing notes: Not publicly accessible
 
+---
+
+## Processed Datasets
+The following datasets are the processed ones:
 ---
