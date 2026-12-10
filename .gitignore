@@ -222,11 +222,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Additional things 
-data/
+# Additional things to ignore
 data/processed
 data/raw
-results/
 *.tif
 *.gpkg
 .ipynb_checkpoints/
