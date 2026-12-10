@@ -9,27 +9,45 @@ This is the GitHub repository for my project Surface Types in the Area of Soloth
 
 In the area of Solothurn, to what extent can Geo AI, especially semantic segmentation, be used and trained to distinguish between natural and hard road surfaces ?
 
+My area of interest (AOI) is : SPECIFIY COORDINATES HERE
+
 ---
 ## Data sources
 
 List the datasets, providers, access routes, dates, formats and licences where relevant.
+- SWISSTLM3D provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, FORMAT, LICENCE
+
+- ADD RASTER DATA
 
 ---
 ## Methods
 
-Briefly explain the main workflow and method choices.
+Briefly explain the main workflow and method choices. (explain encoder, learing rate and batch size)
 
-For this project GeoAI semantic segmentation was used. 
+For this project GeoAI semantic segmentation was used in the following workflow: 
+1. Raster data [SPECIFIY WHAT] was inspected and merged into a mosaic tiff
+2. SWISSTLM3D's road layer was inspected and clipped to the area of the mosaic tiff
+3. Road were assigned respective buffer areas
+4. Hard and natural roads were assigned class values of 1 and 2 respectively
+5. The AOI was split in the middle into a train area (eastern half) and a test area (western half)
+6. Respective tiles were created and exported
+7. A semantic segmentation smoke test of only 2 epochs was run to inspect the model
+8. A semantic segementation test of 20 epochs was run
+9. The model was evaluated
+10. The model was inferred
+11. And inference was polygonized to be mapped
+12. Further validation scores were evaluated and graphs created
+
 
 ---
 ## Repository structure
 
-Explain the main folders and important files.
+Explain the main folders and important files. ADD RESULTS FOLDER
 
 The data folder contains both raw data and processed data, categorized according to vector and raster data.
-The notebooks show the different sections of the project. They are ennumerated and labeled. 
+The notebooks show the different sections of the project. They are ennumerated in the order to be run and labeled according to what they do.
 
-ADD RESULTS FOLDER
+
 
 ---
 ## How to run
@@ -45,6 +63,11 @@ Summarise the key result and link to important figures or outputs.
 ## Limitations
 
 State important limitations, uncertainties or incomplete parts.
+
+This project is limited in that it only looks at a small AOI. Future projects might want to try and transfer the model to different areas of Switzerland. 
+
+
+An further option is the use of hand-labelling polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Further investiation might be needed. 
 
 ---
 ## AI use
