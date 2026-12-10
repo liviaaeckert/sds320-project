@@ -15,9 +15,10 @@ My area of interest (AOI) is : SPECIFIY COORDINATES HERE
 ## Data sources
 
 List the datasets, providers, access routes, dates, formats and licences where relevant.
-- SWISSTLM3D provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, FORMAT, LICENCE
 
-- ADD RASTER DATA
+- SWISSTLM3D Version 2.4: provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, DATE, vector data, publicly accessible 
+
+- SWISSIMAGE RS: provided by the Federal Office of Topography swisstopo, made accessible through ETH library, DATE, raster data, not publicly accessible
 
 For more specific descriptions on how the data was used, please refer to the README file in the data folder.
 
