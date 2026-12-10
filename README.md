@@ -19,6 +19,8 @@ List the datasets, providers, access routes, dates, formats and licences where r
 
 - ADD RASTER DATA
 
+For more specific descriptions on how the data was used, please refer to the README file in the data folder.
+
 ---
 ## Methods
 
