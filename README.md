@@ -9,42 +9,34 @@ This is the GitHub repository for my project Surface Types in the Area of Soloth
 
 In the area of Solothurn, to what extent can Geo AI, especially semantic segmentation, be used and trained to distinguish between natural and hard road surfaces?
 
-AOI: 
-
 ---
 ## Data sources
 
-List the datasets, providers, access routes, dates, formats and licences where relevant.
+- SWISSTLM3D Version 2.4: provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, from 2026 (which does still contain for the Canton of Solothurn the data from 2024), vector data, publicly accessible 
+- SWISSIMAGE RS: provided by the Federal Office of Topography swisstopo, made accessible through ETH library, from 2024 for the inquired AOI, raster data, not publicly accessible
 
-- SWISSTLM3D Version 2.4: provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, DATE, vector data, publicly accessible 
-
-- SWISSIMAGE RS: provided by the Federal Office of Topography swisstopo, made accessible through ETH library, DATE, raster data, not publicly accessible
-
-For more specific descriptions on how the data was used, please refer to the README file in the data folder.
+For more specific data descriptions and how it data was used, please refer to the README file in the data folder.
 
 ---
 ## Methods Briefly explain the main workflow and method choices. (explain encoder, learing rate and batch size)
 
-This project is based on GeoAI's semantic segmentation.  Two models have been created. 
-
-Model 1 tries to distinguish between asphalt and gravel paths. For this a hand labelled polygons were assigned. However, due to missing ground truth data and limited time capacity Model 1 was not further pursued. Please refer to the limitation section for further information.
-
-Model 2 was created that relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (eastern half) and a test area (western half). Respective tiles were created and exported and the semantic model was run for 10 epochs at a DEFINE ENCODERS HERE. Afterwards the model was evalued, infered, poligonized and mapped. 
+This project is based on GeoAI's semantic segmentation. Several approaches have been tested. This GitHub Repository shows the final model. It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (eastern half) and a test area (western half). Respective tiles were created and exported and the semantic model was run for 10 epochs at a DEFINE ENCODERS HERE. Afterwards the model was evalued, infered, poligonized and mapped. 
 
 ---
 ## Repository structure
 
 Explain the main folders and important files. ADD RESULTS FOLDER
 
-- The data folder contains both raw data and processed data. Processed data is further divided into model_1 data and model_2 data. 
-- The Model_1 and Model_2 data folders contain both the unet outputs as well as corresponding evaluation figures and graphs. 
+- The data folder contains both raw data and processed data. Due to the size of the datasets both data/raw and data/processed are in the gitignore.
 - The notebooks show the different sections of the project. They are ennumerated in the order to be run and labeled according their consequence of running. 
-
+- The model data folders contain both the unet outputs as well as corresponding evaluation figures and graphs.
+- The environement lists all important packages and things that need to be installed to run this repository.
 
 ---
 ## How to run
 
-Explain the environment setup and the order of notebooks or scripts.
+The environment: EXPLAIN
+You can run the notebooks according to their ennumeration. Further details on the procedure can be found within the notebooks.
 
 ---
 ## Results
@@ -58,7 +50,8 @@ State important limitations, uncertainties or incomplete parts.
 
 - This project is limited in that it only looks at a small AOI. Future projects might want to try and transfer the model to different areas of Switzerland. 
 - Different weights might be tested to compensate for the imbalance of training data. 
-- A further option is the use of hand-labelling polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Further investiation might be needed. Due to time limitations it has been refrained from creating additional test labels. Thus this model is not finally evaluated. It rather serves as an entry point for future research.
+- A further option is the use of hand-labelling polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Due to missing ground truth data and limited time capacity this model's approach was not inferred. Further investiation might be needed and this limited approach could serve as an entry point for future research.
+- GeoAI export tiff function was tried, however the kernel crashed multiple times. That is why I tried to export the tiles with rasterio only. CPU Colab might mititage this issue. 
 
 ---
 ## Further references consulted in the frame of this project
@@ -69,7 +62,6 @@ State important limitations, uncertainties or incomplete parts.
 ## AI use
 
 In this project, ChatGPT 6 and Claude Sonnet 5.5 were used for coding assistance, debugging code and enhancing my understanding. AI-generated content was reviewed, edited and validated. 
-
 
 ---
 ## Licence and citation
