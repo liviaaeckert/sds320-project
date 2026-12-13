@@ -229,3 +229,4 @@ data/raw
 *.gpkg
 .ipynb_checkpoints/
 __pycache__/
+*mosaic.tif
