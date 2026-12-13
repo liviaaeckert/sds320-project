@@ -49,8 +49,10 @@ Summarise the key result and link to important figures or outputs.
 State important limitations, uncertainties or incomplete parts.
 
 - This project is limited in that it only looks at a small AOI. Future projects might want to try and transfer the model to different areas of Switzerland. 
-- Different weights might be tested to compensate for the imbalance of training data. 
-- A further option is the use of hand-labelling polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Due to missing ground truth data and limited time capacity this model's approach was not inferred. Further investiation might be needed and this limited approach could serve as an entry point for future research.
+- There is a strong class imbalance of hard vs. natural surface types with hard surface types being dominant. Different weights should applied and tested to compensate for this imbalance of training data. Here again a larger AOI might as well compensate for this effect.
+- Different learning rates should be tested to determine which learning rate is the most efficient one.
+- The number of epochs should be increased to see if the model will perform better. 
+- Initially, the idea was explored to hand-label polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Due to missing ground truth data and limited time capacity this model's approach was not inferred. Further investiation might be needed and this limited approach could serve as an entry point for future research.
 - GeoAI export tiff function was tried, however the kernel crashed multiple times. That is why I tried to export the tiles with rasterio only. CPU Colab might mititage this issue. 
 
 ---
