@@ -1,9 +1,7 @@
 # Datasets explained 
 
 ## Raw Datasets
-The following raw datasets were used in this project: 
 ---
-
 Dataset name: SWISSTLM3D, Version 2.4 <br>
 Provider: Federal Office of Topography swisstopo <br>
 URL or access route: https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d <br>
@@ -17,7 +15,6 @@ Processing notes: Publicly available datasets<br>
 Can the data be shared publicly?
 
 ---
-
 Dataset name: SWISSIMAGE RS<br>
 Provider: Federal Office of Topography swisstopo provided by ETH library <br>
 URL or access route: personally sent<br>
@@ -32,5 +29,4 @@ Processing notes: Not publicly accessible
 ---
 
 ## Processed Datasets
-The following datasets are the processed ones:
 ---
