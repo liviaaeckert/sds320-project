@@ -23,24 +23,13 @@ List the datasets, providers, access routes, dates, formats and licences where r
 For more specific descriptions on how the data was used, please refer to the README file in the data folder.
 
 ---
-## Methods
+## Methods Briefly explain the main workflow and method choices. (explain encoder, learing rate and batch size)
 
-Briefly explain the main workflow and method choices. (explain encoder, learing rate and batch size)
+This project is based on GeoAI's semantic segmentation.  Two models have been created. 
 
-For this project GeoAI semantic segmentation was used in the following workflow: 
-1. Raster data [SPECIFIY WHAT] was inspected and merged into a mosaic tiff
-2. SWISSTLM3D's road layer was inspected and clipped to the area of the mosaic tiff
-3. Road were assigned respective buffer areas
-4. Hard and natural roads were assigned class values of 1 and 2 respectively
-5. The AOI was split in the middle into a train area (eastern half) and a test area (western half)
-6. Respective tiles were created and exported
-7. A semantic segmentation smoke test of only 2 epochs was run to inspect the model
-8. A semantic segementation test of 20 epochs was run
-9. The model was evaluated
-10. The model was inferred
-11. And inference was polygonized to be mapped
-12. Further validation scores were evaluated and graphs created
+Model 1 tries to distinguish between asphalt and gravel paths. For this a hand labelled polygons were assigned. However, due to missing ground truth data and limited time capacity Model 1 was not further pursued. Please refer to the limitation section for further information.
 
+Model 2 was created that relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (eastern half) and a test area (western half). Respective tiles were created and exported and the semantic model was run for 10 epochs at a DEFINE ENCODERS HERE. Afterwards the model was evalued, infered, poligonized and mapped. 
 
 ---
 ## Repository structure
