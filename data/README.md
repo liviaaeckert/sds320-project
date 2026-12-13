@@ -30,3 +30,4 @@ Processing notes: Not publicly accessible
 
 ## Processed Datasets
 ---
+-  For Model 1 the Swiss TLM3D Streets dataset after being buffered was opened in QGIS where streets and paths were manually labeled to be either asphalt or gravel. This hand labeled set was subsequently used for the Model 1 test. Since there is no respective ground-truth dataset, it could not be verified and therefore is prone to errors. 
