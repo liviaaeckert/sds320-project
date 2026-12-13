@@ -1,36 +1,32 @@
 # Datasets explained 
 
 ## Raw Datasets
-The following raw datasets were used in this project: 
 ---
-
-Dataset name: SWISSTLM3D, Version 2.4
-Provider: Federal Office of Topography swisstopo
-URL or access route: https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d
-Download date: 
-Spatial coverage: Switzerland and the Principality of Liechtenstein
-Temporal coverage: 2026
-Format: 3D Vector Dataset
-Coordinate reference system: LV95 LN02
-Licence: According to the Nutzungsbedingungen für kostenlose Geodaten und Geodienste (OGD) von swisstopo available at: https://www.swisstopo.admin.ch/de/nutzungsbedingungen-kostenlose-geodaten-und-geodienste
-Processing notes: Publicly available datasets
+Dataset name: SWISSTLM3D, Version 2.4 <br>
+Provider: Federal Office of Topography swisstopo <br>
+URL or access route: https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d <br>
+Download date: <br>
+Spatial coverage: Switzerland and the Principality of Liechtenstein<br>
+Temporal coverage: 2026<br>
+Format: 3D Vector Dataset<br>
+Coordinate reference system: LV95 LN02<br>
+Licence: According to the Nutzungsbedingungen für kostenlose Geodaten und Geodienste (OGD) von swisstopo available at: https://www.swisstopo.admin.ch/de/nutzungsbedingungen-kostenlose-geodaten-und-geodienste<br>
+Processing notes: Publicly available datasets<br>
 Can the data be shared publicly?
 
 ---
-
-Dataset name: SWISSIMAGE RS
-Provider: Federal Office of Topography swisstopo provided by ETH library 
-URL or access route: personally sent
-Download date: 1st of November 2026
-Spatial coverage: 
-Temporal coverage: 2024
-Format: Raster data
-Coordinate reference system: 
-Licence: 
+Dataset name: SWISSIMAGE RS<br>
+Provider: Federal Office of Topography swisstopo provided by ETH library <br>
+URL or access route: personally sent<br>
+Download date: 1st of November 2026<br>
+Spatial coverage: <br>
+Temporal coverage: 2024<br>
+Format: Raster data<br>
+Coordinate reference system: <br>
+Licence: <br>
 Processing notes: Not publicly accessible
 
 ---
 
 ## Processed Datasets
-The following datasets are the processed ones:
 ---
