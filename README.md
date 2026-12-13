@@ -47,9 +47,9 @@ For this project GeoAI semantic segmentation was used in the following workflow:
 
 Explain the main folders and important files. ADD RESULTS FOLDER
 
-The data folder contains both raw data and processed data, categorized according to vector and raster data.
-The notebooks show the different sections of the project. They are ennumerated in the order to be run and labeled according to what they do.
-
+- The data folder contains both raw data and processed data. Processed data is further divided into model_1 data and model_2 data. 
+- The Model_1 and Model_2 data folders contain both the unet outputs as well as corresponding evaluation figures and graphs. 
+- The notebooks show the different sections of the project. They are ennumerated in the order to be run and labeled according their consequence of running. 
 
 
 ---
@@ -67,10 +67,9 @@ Summarise the key result and link to important figures or outputs.
 
 State important limitations, uncertainties or incomplete parts.
 
-This project is limited in that it only looks at a small AOI. Future projects might want to try and transfer the model to different areas of Switzerland. 
-
-
-An further option is the use of hand-labelling polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Further investiation might be needed. 
+- This project is limited in that it only looks at a small AOI. Future projects might want to try and transfer the model to different areas of Switzerland. 
+- Different weights might be tested to compensate for the imbalance of training data. 
+- A further option is the use of hand-labelling polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Further investiation might be needed. Due to time limitations it has been refrained from creating additional test labels. Thus this model is not finally evaluated. It rather serves as an entry point for future research.
 
 ---
 ## Further references consulted in the frame of this project
@@ -78,7 +77,7 @@ An further option is the use of hand-labelling polygons of known paths and compa
 - https://tech.stdl.ch/PROJ-ROADSURF/#23-swissimage-rs
 
 ---
-## AI use State whether and how AI tools were used, if applicable.
+## AI use
 
 In this project, ChatGPT 6 and Claude Sonnet 5.5 were used for coding assistance, debugging code and enhancing my understanding. AI-generated content was reviewed, edited and validated. 
 
@@ -86,4 +85,4 @@ In this project, ChatGPT 6 and Claude Sonnet 5.5 were used for coding assistance
 ---
 ## Licence and citation
 
-Explain how the project code, figures or data may be reused, if applicable.
+Although this repository is publicly available for now, it is mainly to enable the grading of this project. I do not specifically wish that this project code, figures and data is reused. However, it is publicly accessible and can be reused provided citations are made correctly and in line with the Nutzungsbedinungen from Federal Office of Topography swisstopo.
