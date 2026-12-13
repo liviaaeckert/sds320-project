@@ -232,3 +232,8 @@ __pycache__/
 *mosaic.tif
 model/unnet_output
 model/unnet_output_2
+
+data/01_raw/
+data/02_processed/
+model/
+*.pth
