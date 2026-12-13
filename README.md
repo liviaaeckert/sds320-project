@@ -9,7 +9,7 @@ This is the GitHub repository for my project Surface Types in the Area of Soloth
 
 In the area of Solothurn, to what extent can Geo AI, especially semantic segmentation, be used and trained to distinguish between natural and hard road surfaces?
 
-AOI
+AOI: 
 
 ---
 ## Data sources
@@ -45,8 +45,6 @@ Explain the main folders and important files. ADD RESULTS FOLDER
 ## How to run
 
 Explain the environment setup and the order of notebooks or scripts.
-
-
 
 ---
 ## Results
