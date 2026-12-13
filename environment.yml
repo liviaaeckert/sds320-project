@@ -1,4 +1,4 @@
-name: sds320
+name: sds320_final
 channels:
   - conda-forge
   - nodefaults
