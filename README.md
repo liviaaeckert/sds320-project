@@ -59,6 +59,7 @@ State important limitations, uncertainties or incomplete parts.
 ## Further references consulted in the frame of this project
 - https://hendrikwulf.github.io/sds320-jb/
 - https://tech.stdl.ch/PROJ-ROADSURF/#23-swissimage-rs
+- https://opengeoai.org/workshops/semantic/semantic_segmentation/?h=semant#environment-setup
 
 ---
 ## AI use
