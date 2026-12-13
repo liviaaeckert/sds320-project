@@ -230,3 +230,5 @@ data/processed
 .ipynb_checkpoints/
 __pycache__/
 *mosaic.tif
+model/unnet_output
+model/unnet_output_2
