@@ -18,10 +18,11 @@ In the area of Solothurn, to what extent can Geo AI, especially semantic segment
 For more specific data descriptions and how it data was used, please refer to the README file in the data folder.
 
 ---
-## Methods Briefly explain the main workflow and method choices
+## Methods
 
 This project is based on GeoAI's semantic segmentation. Several approaches have been tested. This GitHub Repository shows the final model. <br>
 It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (western half) and a test area (eastern half) to account for the large forested patch in the middle of the AOI. For the training area tiles were created and exported. The geoai semantic segmentation model was run for 5 epochs with a resnet18 encoder at a learning rate of 0.001 with a batch size of 8 and a validation split of 0.2. The choice in the resnet 18 encoder because it is said to be a little faster than the default encoder resnet34 suggested in the course. Then training model was evaluated and infered to the test area. <br>
+
 *Please note that this is an adjusted model version to the one presented in the final presentation in class on the 8th of December 2026* 
 
 ---
