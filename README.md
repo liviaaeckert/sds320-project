@@ -79,7 +79,7 @@ This shows that hard surfaces are much preciser predicted than natural surfaces.
 ## AI use
 
 In this project, ChatGPT 6, Claude Sonnet 5.5 and Claude Opus 5.5 were used for coding assistance, debugging code, suggestions for possible approaches for data 
-processing and analysis and generally enhancing my coding and programming knowledge. I-generated content was reviewed, edited and validated. 
+processing and analysis and generally enhancing my coding and programming knowledge. AI-generated content was reviewed, edited and validated. 
 
 ---
 ## Licence and citation
