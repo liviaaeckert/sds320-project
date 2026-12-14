@@ -20,7 +20,7 @@ For more specific data descriptions and how it data was used, please refer to th
 ---
 ## Methods Briefly explain the main workflow and method choices
 
-This project is based on GeoAI's semantic segmentation. Several approaches have been tested. This GitHub Repository shows the final model. It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (eastern half) and a test area (western half) to account for the large forested patch in the middle of the AOI. Respective tiles were created and exported and the semantic model was run for 10 epochs with a resnet18 encoder at a learning rate of 0.001 with validation split of 0.2. The choice in the resnet 18 encoder is it is a little faster. 
+This project is based on GeoAI's semantic segmentation. Several approaches have been tested. This GitHub Repository shows the final model. It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (eastern half) and a test area (western half) to account for the large forested patch in the middle of the AOI. Respective tiles were created and exported and the semantic model was run for 5 epochs with a resnet18 encoder at a learning rate of 0.001 with validation split of 0.2. The choice in the resnet 18 encoder is it is a little faster. 
 Afterwards the model was evalued, infered, poligonized and mapped. 
 
 ---
