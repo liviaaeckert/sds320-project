@@ -49,14 +49,14 @@ The final validation numbers of training summary are the following:
 - Recall: 0.8669
 - Validation loss: 0.3617
 
-Infering the training to the test area leads to the following: 
-| class | precision | recall | F1 | IoU |
-| ------|  ------| ------| ------| ------|
-| hard | 0.946	| 0.807	| 0.871	| 0.772 |
-| natur | 0.752 |	0.927 |	0.830	|0.710|
+Infering the training to the test area leads to the following (higher values highlighted in bold): 
 
+| class | precision | recall | F1-Score | IoU |
+| :------:|  :------:| :------:| :------:| :------:|
+| hard | **0.946**	| 0.807	| **0.871**	| **0.772** |
+| natur | 0.752 |	**0.927** |	0.830	|0.710|
 
-
+This shows that hard surfaces are much preciser predicted than natural surfaces. In contrast, natural road surfaces are good at being identified, yet its precision in prediction is weaker, indicating more false positives.
 
 ---
 ## Limitations
