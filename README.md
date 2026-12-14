@@ -64,7 +64,8 @@ Summarise the key result and link to important figures or outputs.
 ---
 ## AI use
 
-In this project, ChatGPT 6, Claude Sonnet 5.5 and Claude Opus 5.5 were used for coding assistance, debugging code and enhancing my general coding and programming understanding. AI-generated content was reviewed, edited and validated. 
+In this project, ChatGPT 6, Claude Sonnet 5.5 and Claude Opus 5.5 were used for coding assistance, debugging code, suggestions for possible approaches for data 
+processing and analysis and generally enhancing my coding and programming knowledge. I-generated content was reviewed, edited and validated. 
 
 ---
 ## Licence and citation
