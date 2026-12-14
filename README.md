@@ -75,6 +75,8 @@ This shows that hard surfaces are much preciser predicted than natural surfaces.
 ## Further references consulted in the frame of this project
 - https://hendrikwulf.github.io/sds320-jb/
 - https://tech.stdl.ch/PROJ-ROADSURF/#23-swissimage-rs
+- https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d
+- https://www.swisstopo.admin.ch/de/orthobilder-swissimage-10-cm
 - https://opengeoai.org/workshops/semantic/semantic_segmentation/?h=semant#environment-setup
 
 ---
