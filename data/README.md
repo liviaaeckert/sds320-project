@@ -21,7 +21,7 @@ Spatial coverage: Requested AOI <br>
 Temporal coverage: 2024<br>
 Format: Raster data<br>
 Coordinate reference system: LV95 <br>
-Licence: To my current knowledge according to the Nutzungsbedingungen für kostenlose Geodaten und Geodienste (OGD) von swisstopo available at: https://www.swisstopo.admin.ch/de/nutzungsbedingungen-kostenlose-geodaten-und-geodienste<br><br>
+Licence: To my current knowledge according to the Nutzungsbedingungen für kostenlose Geodaten und Geodienste (OGD) von swisstopo available at: https://www.swisstopo.admin.ch/de/nutzungsbedingungen-kostenlose-geodaten-und-geodienste<br>
 Processing notes: Not publicly accessible
 
 ---
