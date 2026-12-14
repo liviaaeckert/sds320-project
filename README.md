@@ -40,9 +40,23 @@ The environment first installs the relevant jupyter packages to run the notebook
 You can run the notebooks according to their ennumeration. Further details on the procedure and what the notebooks are doing exactly is listed within the notebooks themselves. 
 
 ---
-## Results
+## Results Summarise the key result and link to important figures or outputs.
 
-Summarise the key result and link to important figures or outputs.
+The final validation numbers of training summary are the following:
+- IoU: 0.7186
+- F1: 0.8342
+- Precision: 0.8223
+- Recall: 0.8669
+- Validation loss: 0.3617
+
+Infering the training to the test area leads to the following: 
+| class | precision | recall | F1 | IoU |
+| ------|  ------| ------| ------| ------|
+| hard | 
+| natur |
+
+
+
 
 ---
 ## Limitations
