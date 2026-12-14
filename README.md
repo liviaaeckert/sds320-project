@@ -42,9 +42,9 @@ The environment first installs the relevant jupyter packages to run the notebook
 You can run the notebooks according to their ennumeration. Further details on the procedure and what the notebooks are doing exactly is listed within the notebooks themselves. 
 
 ---
-## Results Summarise the key result and link to important figures or outputs.
+## Results
 
-The final validation numbers of training summary are the following:
+Generally geoai semantic segmentation is good at classifing road surface types of already known roads. The final validation numbers of training summary are the following:
 - IoU: 0.719
 - F1: 0.834
 - Precision: 0.822
