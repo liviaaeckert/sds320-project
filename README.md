@@ -15,13 +15,13 @@ In the area of Solothurn, to what extent can Geo AI, especially semantic segment
 - SWISSTLM3D Version 2.4: provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, from 2026 (which does still contain for the Canton of Solothurn the data from 2024, for more information please check the report), vector data, publicly accessible 
 - SWISSIMAGE RS: provided by the Federal Office of Topography swisstopo, made accessible through ETH library, from 2024 for the inquired AOI, raster data, not publicly accessible
 
-*For more specific data descriptions, please refer to the README file in the data folder. This you can find here: [VIEW DATA README](data/README.md)*
+*For more specific data descriptions, please refer to the README file in the data folder. This you can find by [looking at the data README](data/README.md)*
 
 ---
 ## Methods
 
 This project is based on GeoAI's semantic segmentation. Several approaches have been tested. This GitHub Repository shows the final model. <br>
-It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (western half) and a test area (eastern half) to account for the large forested patch in the middle of the AOI. How this looks like you can see at [View Area Split](results/figures/map1_ground_truth.png). For the training area tiles were created and exported. The geoai semantic segmentation model was run for 5 epochs with a resnet18 encoder at a learning rate of 0.001 with a batch size of 8 and a validation split of 0.2. The choice in the resnet 18 encoder because it is said to be a little faster than the default encoder resnet34 suggested in the course. Then training model was evaluated and infered to the test area. <br>
+It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (western half) and a test area (eastern half) to account for the large forested patch in the middle of the AOI. How this looks like you can see in the [visualization of the area split](results/figures/map1_ground_truth.png). For the training area tiles were created and exported. The geoai semantic segmentation model was run for 5 epochs with a resnet18 encoder at a learning rate of 0.001 with a batch size of 8 and a validation split of 0.2. The choice in the resnet 18 encoder because it is said to be a little faster than the default encoder resnet34 suggested in the course. Then training model was evaluated and infered to the test area. <br>
 
 *Please note that this is an adjusted model version to the one presented in the final presentation in class on the 8th of December 2026* 
 
