@@ -58,7 +58,7 @@ Infering the training to the test area leads to the following (higher values hig
 | hard | **0.946**	| 0.807	| **0.871**	| **0.772** |
 | natur | 0.752 |	**0.927** |	0.830	|0.710|
 
-This shows that hard surfaces are much preciser predicted than natural surfaces. In contrast, natural road surfaces are good at being identified, yet its precision in prediction is weaker, indicating more false positives. A visualization of the map can be seen [here](results/figures/map2_test_area.png).
+This shows that hard surfaces are much preciser predicted than natural surfaces. In contrast, natural road surfaces are good at being identified, yet its precision in prediction is weaker, indicating more false positives and overfitting. A visualization of the map can be seen [here](results/figures/map2_test_area.png).
 
 ---
 ## Limitations
@@ -69,8 +69,7 @@ This shows that hard surfaces are much preciser predicted than natural surfaces.
 - There is no extensive comparision of hyperparameter changes. Consequently, future research should try different encoders (e.g. resnet34), different learning rates, different tile sizes and different epoch numbers and compare them against each other to determine which is the most efficient combination. 
 - The model is only trained to distinguish between already known paths in the SWISSTLM3D data set. Any road or path newly constructed or informally walked is not part of the model.
 - The model is only trained in one year (2024). Extending this analysis to different years and differnt seasons might be beneficial to feed the model with more input information.
-- So far a pixel regression is missing from this model. Having one could enhance a better understanding of the area. 
-- Initially, the idea was explored to hand-label polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Due to missing ground truth data and limited time capacity this model's approach was not inferred. Further investiation might be needed and this limited approach could serve as an entry point for future research.
+- Initially, the idea explored to hand-label polygons and run the semantic segmentation model on these labels The attempts at performing such an analysis were only limitedly successful. Due to missing ground truth data and limited time capacity this model's approach was not inferred. Further investiation might be needed and this limited approach could serve as an entry point for future research.
 - GeoAI export tiff function was tried, however the kernel crashed multiple times. That is why I tried to export the tiles with rasterio only. GPU-Colab might mititage this issue and enable faster and more efficient training.  
 
 ---
