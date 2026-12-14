@@ -12,16 +12,18 @@ In the area of Solothurn, to what extent can Geo AI, especially semantic segment
 ---
 ## Data sources
 
-- SWISSTLM3D Version 2.4: provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, from 2026 (which does still contain for the Canton of Solothurn the data from 2024), vector data, publicly accessible 
+- SWISSTLM3D Version 2.4: provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, from 2026 (which does still contain for the Canton of Solothurn the data from 2024, for more information please check the report), vector data, publicly accessible 
 - SWISSIMAGE RS: provided by the Federal Office of Topography swisstopo, made accessible through ETH library, from 2024 for the inquired AOI, raster data, not publicly accessible
 
-For more specific data descriptions and how it data was used, please refer to the README file in the data folder.
+*For more specific data descriptions, please refer to the README file in the data folder.*
 
 ---
-## Methods Briefly explain the main workflow and method choices
+## Methods
 
 This project is based on GeoAI's semantic segmentation. Several approaches have been tested. This GitHub Repository shows the final model. <br>
-It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (western half) and a test area (eastern half) to account for the large forested patch in the middle of the AOI. For the training area tiles were created and exported. The geoai semantic segmentation model was run for 5 epochs with a resnet18 encoder at a learning rate of 0.001 with a batch size of 8 and a validation split of 0.2. The choice in the resnet 18 encoder because it is said to be a little faster than the default encoder resnet34 suggested in the course. Then training model was evaluated and infered to the test area.
+It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (western half) and a test area (eastern half) to account for the large forested patch in the middle of the AOI. For the training area tiles were created and exported. The geoai semantic segmentation model was run for 5 epochs with a resnet18 encoder at a learning rate of 0.001 with a batch size of 8 and a validation split of 0.2. The choice in the resnet 18 encoder because it is said to be a little faster than the default encoder resnet34 suggested in the course. Then training model was evaluated and infered to the test area. <br>
+
+*Please note that this is an adjusted model version to the one presented in the final presentation in class on the 8th of December 2026* 
 
 ---
 ## Repository structure
@@ -36,7 +38,7 @@ Explain the main folders and important files. ADD RESULTS FOLDER
 ---
 ## How to run
 
-The environment first installs the relevant jupyter packages to run the notebook, then introduced geospatial packages specifically before adding python environements and cloud accesses. In the end pip is introduced to handle certain for the GeoAI dependencies. Is a copy of the environment file provided in the SDS320 course. Only boto3, s3fs, awscli were removed since this project does not use these cloud storages. <br>
+The environment first installs the relevant jupyter packages to run the notebook, then introduced geospatial packages specifically before adding python environements and cloud accesses. In the end pip is introduced to handle certain for the GeoAI dependencies. Is a copy of the environment file provided in the SDS320 course. Only *boto3, s3fs, awscli* were removed since this project does not use these cloud storages. <br>
 You can run the notebooks according to their ennumeration. Further details on the procedure and what the notebooks are doing exactly is listed within the notebooks themselves. 
 
 ---
@@ -73,6 +75,8 @@ This shows that hard surfaces are much preciser predicted than natural surfaces.
 ## Further references consulted in the frame of this project
 - https://hendrikwulf.github.io/sds320-jb/
 - https://tech.stdl.ch/PROJ-ROADSURF/#23-swissimage-rs
+- https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d
+- https://www.swisstopo.admin.ch/de/orthobilder-swissimage-10-cm
 - https://opengeoai.org/workshops/semantic/semantic_segmentation/?h=semant#environment-setup
 
 ---
