@@ -58,7 +58,7 @@ Infering the training to the test area leads to the following (higher values hig
 | hard | **0.946**	| 0.807	| **0.871**	| **0.772** |
 | natur | 0.752 |	**0.927** |	0.830	|0.710|
 
-This shows that hard surfaces are much preciser predicted than natural surfaces. In contrast, natural road surfaces are good at being identified, yet its precision in prediction is weaker, indicating more false positives. A visualization of the map can be seen[here](results/figures/map2_test_area.png).
+This shows that hard surfaces are much preciser predicted than natural surfaces. In contrast, natural road surfaces are good at being identified, yet its precision in prediction is weaker, indicating more false positives. A visualization of the map can be seen [here](results/figures/map2_test_area.png).
 
 ---
 ## Limitations
