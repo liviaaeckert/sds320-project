@@ -231,8 +231,7 @@ data/processed
 __pycache__/
 *mosaic.tif
 model/unnet_output
-model/unnet_output_2
-
+model/
 data/01_raw/
 data/02_processed/
 model/
