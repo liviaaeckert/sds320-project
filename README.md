@@ -43,11 +43,11 @@ You can run the notebooks according to their ennumeration. Further details on th
 ## Results Summarise the key result and link to important figures or outputs.
 
 The final validation numbers of training summary are the following:
-- IoU: 0.7186
-- F1: 0.8342
-- Precision: 0.8223
-- Recall: 0.8669
-- Validation loss: 0.3617
+- IoU: 0.719
+- F1: 0.834
+- Precision: 0.822
+- Recall: 0.867
+- Validation loss: 0.362
 
 Infering the training to the test area leads to the following (higher values highlighted in bold): 
 
