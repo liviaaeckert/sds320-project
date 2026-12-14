@@ -40,6 +40,7 @@ Explain the main folders and important files. ADD RESULTS FOLDER
 
 The environment first installs the relevant jupyter packages to run the notebook, then introduced geospatial packages specifically before adding python environements and cloud accesses. In the end pip is introduced to handle certain for the GeoAI dependencies. Is a copy of the environment file provided in the SDS320 course. Only *boto3, s3fs, awscli* were removed since this project does not use these cloud storages. <br>
 You can run the notebooks according to their ennumeration. Further details on the procedure and what the notebooks are doing exactly is listed within the notebooks themselves. 
+*It is recommended not to run notebook 01 since the data is not uploaded on GitHub. Instead start with notebook 02 directly* 
 
 ---
 ## Results
