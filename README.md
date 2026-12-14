@@ -18,9 +18,10 @@ In the area of Solothurn, to what extent can Geo AI, especially semantic segment
 For more specific data descriptions and how it data was used, please refer to the README file in the data folder.
 
 ---
-## Methods Briefly explain the main workflow and method choices. (explain encoder, learing rate and batch size)
+## Methods Briefly explain the main workflow and method choices
 
-This project is based on GeoAI's semantic segmentation. Several approaches have been tested. This GitHub Repository shows the final model. It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (eastern half) and a test area (western half). Respective tiles were created and exported and the semantic model was run for 10 epochs at a DEFINE ENCODERS HERE. Afterwards the model was evalued, infered, poligonized and mapped. 
+This project is based on GeoAI's semantic segmentation. Several approaches have been tested. This GitHub Repository shows the final model. It relies on the labels 'hard' and 'natural' as preeliminarily defined by the SWISSTLM3D dataset. After creating a mosaic of the SWISSIMAGE RS data, the road layer clipped to on it and class values of 0 (hard) and 1 (natural) assigned. The AOI was split in the middle into a train area (eastern half) and a test area (western half). Respective tiles were created and exported and the semantic model was run for 10 epochs with a resnet18 encoder at a learning rate of 0.001 with validation split of 0.2. The choice in the resnet 18 encoder is it is a little faster. 
+Afterwards the model was evalued, infered, poligonized and mapped. 
 
 ---
 ## Repository structure
@@ -29,14 +30,14 @@ Explain the main folders and important files. ADD RESULTS FOLDER
 
 - The data folder contains both raw data and processed data. Due to the size of the datasets both data/raw and data/processed are in the gitignore.
 - The notebooks show the different sections of the project. They are ennumerated in the order to be run and labeled according their consequence of running. 
-- The model data folders contain both the unet outputs as well as corresponding evaluation figures and graphs.
+- The model data folder contain both the unet outputs as well as corresponding evaluation figures and graphs.
 - The environement lists all important packages and things that need to be installed to run this repository.
 
 ---
 ## How to run
 
-The environment: EXPLAIN
-You can run the notebooks according to their ennumeration. Further details on the procedure can be found within the notebooks.
+The environment first installs the relevant jupyter packages to run the notebook, then introduced geospatial packages specifically before adding python environements and cloud accesses. In the end pip is introduced to handle certain for the GeoAI dependencies. Is a copy of the environment file provided in the SDS320 course. Only boto3, s3fs, awscli were removed since this project does not use these cloud storages. <br>
+You can run the notebooks according to their ennumeration. Further details on the procedure and what the notebooks are doing exactly is listed within the notebooks themselves. 
 
 ---
 ## Results
@@ -46,14 +47,12 @@ Summarise the key result and link to important figures or outputs.
 ---
 ## Limitations
 
-State important limitations, uncertainties or incomplete parts.
-
 - This project is limited in that it only looks at a small AOI. Future projects might want to try and transfer the model to different areas of Switzerland. 
 - There is a strong class imbalance of hard vs. natural surface types with hard surface types being dominant. Different weights should applied and tested to compensate for this imbalance of training data. Here again a larger AOI might as well compensate for this effect.
-- Different learning rates should be tested to determine which learning rate is the most efficient one.
-- The number of epochs should be increased to see if the model will perform better. 
+- Since the SWISSTLM3D stores roads as lines which were buffered, these buffers are prone to errors. It could be that in reality such streets are much wider or narrower and that the buffers now assign an area which is not part of the road to the road which in turn will result in a wrong classification.
+- There is no extensive comparision of hyperparameter changes. Consequently, future research should try different encoders (e.g. resnet34), different learning rates, different tile sizes and different epoch numbers and compare them against each other to determine which is the most efficient combination. 
 - Initially, the idea was explored to hand-label polygons of known paths and compare and contrast it the semantic segmentation model based on the SWISSTLM3D labels. The attempts at performing such an analysis were only limitedly successful. Due to missing ground truth data and limited time capacity this model's approach was not inferred. Further investiation might be needed and this limited approach could serve as an entry point for future research.
-- GeoAI export tiff function was tried, however the kernel crashed multiple times. That is why I tried to export the tiles with rasterio only. CPU Colab might mititage this issue. 
+- GeoAI export tiff function was tried, however the kernel crashed multiple times. That is why I tried to export the tiles with rasterio only. GPU-Colab might mititage this issue and enable faster and more efficient training.  
 
 ---
 ## Further references consulted in the frame of this project
@@ -64,7 +63,7 @@ State important limitations, uncertainties or incomplete parts.
 ---
 ## AI use
 
-In this project, ChatGPT 6 and Claude Sonnet 5.5 were used for coding assistance, debugging code and enhancing my understanding. AI-generated content was reviewed, edited and validated. 
+In this project, ChatGPT 6, Claude Sonnet 5.5 and Claude Opus 5.5 were used for coding assistance, debugging code and enhancing my general coding and programming understanding. AI-generated content was reviewed, edited and validated. 
 
 ---
 ## Licence and citation

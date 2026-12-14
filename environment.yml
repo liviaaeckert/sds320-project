@@ -33,9 +33,6 @@ dependencies:
   - requests
 
   # Cloud/data access
-  - boto3
-  - s3fs
-  - awscli
   - pystac-client
   - planetary-computer
 
