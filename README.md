@@ -15,7 +15,7 @@ In the area of Solothurn, to what extent can Geo AI, especially semantic segment
 - SWISSTLM3D Version 2.4: provided by the Federal Office of Topography swisstopo, accessible at https://www.swisstopo.admin.ch/en/landscape-model-swisstlm3d, from 2026 (which does still contain for the Canton of Solothurn the data from 2024, for more information please check the report), vector data, publicly accessible 
 - SWISSIMAGE RS: provided by the Federal Office of Topography swisstopo, made accessible through ETH library, from 2024 for the inquired AOI, raster data, not publicly accessible
 
-For more specific data descriptions and how it data was used, please refer to the README file in the data folder.
+*For more specific data descriptions and how it data was used, please refer to the README file in the data folder.*
 
 ---
 ## Methods
