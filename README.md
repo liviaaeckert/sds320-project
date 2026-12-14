@@ -52,8 +52,8 @@ The final validation numbers of training summary are the following:
 Infering the training to the test area leads to the following: 
 | class | precision | recall | F1 | IoU |
 | ------|  ------| ------| ------| ------|
-| hard | 
-| natur |
+| hard | 0.946	| 0.807	| 0.871	| 0.772 |
+| natur | 0.752 |	0.927 |	0.830	|0.710|
 
 
 
